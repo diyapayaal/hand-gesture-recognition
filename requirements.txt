@@ -1,0 +1,60 @@
+# Hand Gesture Recognition - Python Dependencies
+# Python 3.8+
+# 
+# Install with: pip install -r requirements.txt
+
+# =====================================================================
+# CORE DEEP LEARNING
+# =====================================================================
+torch>=2.0.0           # PyTorch deep learning framework
+torchvision>=0.15.0    # PyTorch computer vision utilities
+
+# =====================================================================
+# COMPUTER VISION
+# =====================================================================
+opencv-python>=4.8.0   # OpenCV for image processing and webcam
+
+# =====================================================================
+# IMAGE PROCESSING
+# =====================================================================
+Pillow>=10.0.0         # Python Imaging Library for image operations
+numpy>=1.24.0          # Numerical computing library
+
+# =====================================================================
+# UTILITIES
+# =====================================================================
+matplotlib>=3.7.0      # Plotting library for visualization
+scikit-learn>=1.3.0    # Machine learning utilities (optional)
+tqdm>=4.65.0           # Progress bar library (optional)
+
+# =====================================================================
+# OPTIONAL: JUPYTER & NOTEBOOKS
+# =====================================================================
+# Uncomment below if using Jupyter notebooks
+# jupyter>=1.0.0
+# notebook>=7.0.0
+# ipython>=8.12.0
+
+# =====================================================================
+# OPTIONAL: PRODUCTION DEPLOYMENT
+# =====================================================================
+# Uncomment below for web deployment
+# flask>=2.3.0          # Flask web framework
+# gunicorn>=21.2.0      # WSGI HTTP Server
+
+# =====================================================================
+# OPTIONAL: MODEL OPTIMIZATION
+# =====================================================================
+# Uncomment below for model optimization
+# onnx>=1.14.0          # Open Neural Network Exchange format
+# onnxruntime>=1.15.0   # ONNX runtime for inference
+# tensorboard>=2.13.0   # TensorBoard for visualization
+
+# =====================================================================
+# DEVELOPER TOOLS (for development only)
+# =====================================================================
+# Uncomment below for development
+# black>=23.7.0         # Code formatter
+# flake8>=6.0.0         # Linter
+# pytest>=7.4.0         # Testing framework
+# mypy>=1.4.0           # Static type checker

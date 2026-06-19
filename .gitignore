@@ -1,0 +1,168 @@
+# =====================================================================
+# VIRTUAL ENVIRONMENTS
+# =====================================================================
+venv/
+env/
+ENV/
+.env
+.venv
+
+# =====================================================================
+# PYTHON
+# =====================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =====================================================================
+# PYTORCH & ML MODELS
+# =====================================================================
+*.pth                          # PyTorch model weights (often very large)
+*.pt
+*.pkl
+*.pickle
+models/gesture_model.pth
+models/gesture_model_best.pth
+models/gesture_model_checkpoint.pth
+*.onnx
+*.pb
+checkpoint/
+
+# =====================================================================
+# DATASETS (usually large)
+# =====================================================================
+dataset/archive/                # Raw dataset - DO NOT commit
+processed_dataset/              # Preprocessed images - DO NOT commit
+data/raw/
+data/processed/
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# =====================================================================
+# LOGS & OUTPUTS
+# =====================================================================
+logs/
+*.log
+runs/
+tensorboard/
+training_*.log
+
+# =====================================================================
+# JUPYTER NOTEBOOKS
+# =====================================================================
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+*.ipynb
+
+# =====================================================================
+# IDEs & EDITORS
+# =====================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+.vim/
+
+# =====================================================================
+# TEST & COVERAGE
+# =====================================================================
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+
+# =====================================================================
+# SYSTEM FILES
+# =====================================================================
+.DS_Store
+Thumbs.db
+*.cfg
+*.ini
+.AppleDouble
+.LSOverride
+._*
+
+# =====================================================================
+# TEMPORARY FILES
+# =====================================================================
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+.#*
+
+# =====================================================================
+# CACHE FILES
+# =====================================================================
+.cache/
+*.cache
+
+# =====================================================================
+# SCREENSHOTS & MEDIA
+# =====================================================================
+screenshots/           # Empty folder - add to .gitignore
+notebooks/            # Empty folder - add to .gitignore
+*.mp4
+*.avi
+*.mov
+
+# =====================================================================
+# OS SPECIFIC
+# =====================================================================
+.Thumbs.db
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+Thumbs.db
+.TemporaryItems
+
+# =====================================================================
+# DOCKER (if applicable)
+# =====================================================================
+.dockerignore
+
+# =====================================================================
+# GIT
+# =====================================================================
+.git/
+.gitignore
+
+# DO NOT IGNORE (Important project files)
+!README.md
+!requirements.txt
+!.gitignore
+!setup.py
+!AUDIT_REPORT.md
+!
